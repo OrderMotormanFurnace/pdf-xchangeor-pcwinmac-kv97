@@ -1,4 +1,4 @@
-# 
+# Professional PDF-XChange Editor plugins for Mac OS | Lightweight PDF-XChange Editor plugins for PC Windows. Featuring project coding and audit support — optimized for maximum performance on every platform.
 
 
 
